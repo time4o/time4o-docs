@@ -20,7 +20,7 @@ Det er også mulig å selv endre brikkenummer i direktepåmeldingsløsningen, en
 
 Dette er alt som trengs for å åpne direktepåmeldingen. Det finnes derimot flere konfigueringsmuligheter. 
 
-## Kortbetaling Stripe
+## Kortbetaling Stripe {#stripe}
 
 **Slik aktiverer du Stripe-betaling**
 
