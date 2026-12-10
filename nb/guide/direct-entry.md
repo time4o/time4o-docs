@@ -1,7 +1,6 @@
 # Direktepåmelding
 
-Time4o sin direktepåmelding kan brukes som eneste påmeldingsløsning,
-eller som et suplement til f.eks. Eventor sin påmeldingsløsning.
+Time4o sin direktepåmelding kan brukes som eneste påmeldingsløsning, eller som et suplement til f.eks. Eventor sin påmeldingsløsning. Kortbetaling med Stripe er også tilgjengelig.
 
 Fordelen med Time4o sin påmeldingsløsning i motsetning til Eventor, er at den holder styr på antall ledige kart og antall ledige starttider.
 Når Eventor har stengt sin påmelding og startlister er trukket kan direktepåmeldingen åpne for å ta i mot påmeldinger fram til det er tomt for kart eller starttider uten at arrangør må følge med.
@@ -20,6 +19,33 @@ Det er også mulig å selv endre brikkenummer i direktepåmeldingsløsningen, en
 - QR-kode kan lastes ned som PDF via link nederst på direktepåmeldingssiden.
 
 Dette er alt som trengs for å åpne direktepåmeldingen. Det finnes derimot flere konfigueringsmuligheter. 
+
+## Kortbetaling Stripe
+
+**Slik aktiverer du Stripe-betaling**
+
+1. **Tilgang på klientnivå**
+   Stripe-betaling må først være slått på for klienten din. Dersom du ikke ser Stripe-seksjonen under klientinnstillinger, ta kontakt med support for å få funksjonen aktivert.
+2. **Koble til Stripe-konto**
+   Gå til klientens **Innstillinger** og klikk på **«Koble til Stripe»**. Du blir sendt videre til Stripe for å opprette eller koble til klubbens Stripe-konto og fullføre registreringen.
+   - Hvis du avbryter underveis, kan du når som helst fortsette via **«Fullfør Stripe-oppsett»**.
+   - Når oppsettet er startet, lagres klientens **Stripe account ID** automatisk. Feltet er skrivebeskyttet – kontakt support dersom konto-ID må endres senere.
+3. **Slå på betaling på det enkelte løpet**
+   Gå til løpsinnstillingene under fanen **Direktepåmelding**, aktiver direktepåmelding og huk av for kortbetaling med Stripe.
+
+**Regler og muligheter ved kortbetaling**
+
+- **Kun ved beløp over 0 kr:** Kortbetaling kreves kun dersom totalbeløpet for påmeldingen er større enn 0.
+- **Direkte utbetaling til arrangør:** Betalingene går direkte til arrangørens tilknyttede Stripe-konto (fratrukket gebyrer).
+- **Salgs- og påmeldingsvilkår:** Ved direktepåmelding må deltakeren godta salgs- og påmeldingsvilkårene (der arrangørens opplysninger vises) samt bekrefte at personvernerklæringen er lest før påmeldingen kan fullføres.
+- **Unntak for utvalgte organisasjoner (faktura i stedet for kort):**
+  - På enkeltorganisasjoner i arrangementet kan du huke av for **«Deaktiver betaling»**. Innstillingen arves automatisk av alle underorganisasjoner slik at du kan velge "NOF" om du vil unnta alle norske klubber.
+  - På løpet kan du deretter aktivere **«Deaktiver kortbetaling for merkede organisasjoner»** for å frita disse organisasjonene (og deres underorganisasjoner) fra påkrevd kortbetaling.
+  - Ønsker du at deltakere fra disse organisasjonene likevel skal ha mulighet til å betale med kort, kan du i tillegg aktivere **«Gjør kortbetaling valgfritt for merkede organisasjoner»**.
+  - 
+**Kvittering/faktura** 
+- Deltageren får tilsendt en e-postbekreftelse med lenke til faktura. Lenken til faktura vises også når påmeldingen er fullført.
+  
 
 
 ## E-postbekreftelse
